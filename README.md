@@ -1,5 +1,7 @@
 ### Autonomous R&D & Computational Physics Portfolio
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25760156.svg)](https://doi.org/10.5281/zenodo.25760156)
+
 
 Independent student researcher building automated cross-domain hypothesis pipelines and reproducible physics-informed simulation benchmarks across neuromorphic computing, brain-computer interfaces, spintronics, metamaterials, chemical kinetics, and smart infrastructure.
 
