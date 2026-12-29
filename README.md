@@ -1,6 +1,10 @@
 ### Autonomous R&D & Computational Physics Portfolio
 
+[![DOI](https://zenodo.org)](https://doi.org)
+
 Independent student researcher building automated cross-domain hypothesis pipelines and reproducible physics-informed simulation benchmarks across neuromorphic computing, brain-computer interfaces, spintronics, metamaterials, chemical kinetics, and smart infrastructure.
+
+> **Latest Preprint (Zenodo / CERN OpenAIRE):** *Automated Cross-Domain Hypothesis Synthesis and Simulation-Grounded Hallucination Filtering via Multi-Threaded LLM Pipelines* — [Read Preprint (`DOI: 10.5281/zenodo.25760156`)](https://doi.org)
 
 #### Core Automated Pipeline
 - **[Frankenstein-Lab-247](https://github.com)** — 6-thread automated R&D pipeline deployed on GitHub Actions that samples 10 open scientific archives (arXiv, Europe PMC/PubMed, OpenAlex, CrossRef, Semantic Scholar, NASA NTRS, Internet Archive, GBIF, iNaturalist, Wikipedia) under structured cross-domain prompt constraints, executes generated validation scripts (`RDKit`, `Brian2`, `SciPy`, `SymPy`, `NetworkX`) with up to 3 runtime error-correction retries, and filters outputs via automated thermodynamic auditing.
