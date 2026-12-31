@@ -1,6 +1,6 @@
 # Vyacheslav Mikhaylov (Orenburg, Russia)
 
-[![ORCID](https://shields.io)](https://orcid.org)
+[![ORCID](https://shields.io/badge/ORCID-0009--0006--3811--1269-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0006-3811-1269)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25831038.svg)](https://doi.org/10.5281/zenodo.25831038)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25760156.svg)](https://doi.org/10.5281/zenodo.25760156)
 
